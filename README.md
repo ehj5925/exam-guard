@@ -112,7 +112,7 @@ exam_guard/
 | 노트북 | `brain/Finetune_Colab.ipynb` → [Open in Colab](https://colab.research.google.com/github/ehj5925/exam-guard/blob/main/brain/Finetune_Colab.ipynb) |
 | 베이스 모델 | `Qwen/Qwen3-0.6B` |
 | 방법 | LoRA r=16, alpha=32, dropout 0.05 (q/k/v/o 등), lr 2e-4, epoch 2, batch 2 × accum 8 |
-| 학습 데이터 | `python3 brain/make_train_data.py` → `train.jsonl` 1,500개 (단서 판단 60% / 감독관 명령 22% / 함수 없는 말 13% / 범위 밖 값 5%) |
+| 학습 데이터 | `brain/train.jsonl` 1,500개 (`python3 brain/make_train_data.py`로 똑같이 다시 생성, seed 0) (단서 판단 60% / 감독관 명령 22% / 함수 없는 말 13% / 범위 밖 값 5%) |
 | 테스트셋 | `brain/eval_set.jsonl` 180문항, **학습에 없는 말투**로 따로 만들고 학습 데이터에서 같은 문장은 자동 제외 |
 | GGUF 변환 | 노트북 마지막 단계 또는 `brain/Convert_GGUF_CPU.ipynb` → `exam-guard-Q8_0.gguf` |
 
