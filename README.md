@@ -67,10 +67,10 @@ exam_guard/
 ├── live/                   실시간 부품: eye_live, ear_live, fusion(단서 합치기), brain_live(LLM), rules(대체 규칙), exam(안전장치·보고서), box_link
 ├── eye/                    👀 촬영·라벨·특징·학습: record.sh, auto_seats.py, extract_pose.py, features.py, make_dataset.py, train_eye.py, eye_colab.ipynb
 │   └── models/             eye_rf.joblib (RF 모델)
-├── ear/                    👂 sniffer/sniffer.ino (ESP32), camera_prop/ (시험용 무선 송신 소품), ear_logger.py, analyze_ear.py
+├── ear/                    👂 sniffer/sniffer.ino (ESP32), ear_logger.py, analyze_ear.py (시험용 무선 송신 소품 코드는 공개하지 않음)
 │   └── models/             ear_threshold.json (기준값)
 ├── brain/                  🧠 make_train_data.py, eval_set.jsonl(180문항), Finetune_Colab.ipynb, Convert_GGUF_CPU.ipynb, fc_eval.py, start_server.sh
-├── box/                    🔔 alert_box/alert_box.ino, wiring.html, README.md
+├── box/                    🔔 alert_box/alert_box.ino, 3d/ (상자 STL), wiring.html, README.md
 ├── bench/                  ⏱️ bench_eye.py(FP32/FP16/INT8), bench_llm.py(토큰/초), loop_latency.py(전체 루프 시간)
 ├── check_all.py            🔧 전체 부품 점검
 ├── preview.py · live_view.py  카메라 구도 맞추기 / 실행 중 화면을 브라우저로 보기
@@ -225,8 +225,12 @@ python3 bench/loop_latency.py              # 센서 → 알림 전체 루프 시
 
 | 이름 | 역할 (산출물) | 기여도 |
 |---|---|---|
-| 이학준 | (작성 예정) | 34% |
-| 김민엽 | (작성 예정) | 33% |
-| 김형겸 | (작성 예정) | 33% |
+| 이학준 | 전체 설계·통합(main.py), 귀(ESP32 펌웨어, 장소별 녹음·기준값 분석), 두뇌(LLM 학습 데이터, Colab 미세조정, 안전장치), Jetson 최적화·성능 측정, 보고서·GitHub | 34% |
+| 김민엽 | 아이디어 기획·피드백, 눈 담당: 학습용 영상 촬영과 자세 분류(RF) 모델 학습, 시연 촬영 | 33% |
+| 김형겸 | 알림 상자 하드웨어 담당: 3D 출력(`box/3d/`), 부품 조립·배선, 시연 촬영, 최종 발표 | 33% |
+
+**알려진 한계**
+- 전파 좌/우 판단은 보드 배치에 의존: 시연에서 L 보드를 2번 좌석 쪽에 두어 2번 옆 송신기 신호가 1번에 연결됨 → 설치 때 L 보드는 카메라 화면 왼쪽 칸(1번) 쪽에 두기
+- 오른쪽 위치 판단이 약함(현장 테스트 R 2/8), 눈 RF의 의심 잡은 비율 61%
 
 부품: 실습 키트와 개인 보유 부품만 사용, **추가 구매 0원**
