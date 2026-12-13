@@ -1,0 +1,180 @@
+{"text": "한 줄에 3자리씩 3줄로 배치돼 있어", "expect": [{"name": "build_seat_map", "arguments": {"rows": 3, "cols": 3}}]}
+{"text": "오늘 시험 리포트 써 줘", "expect": [{"name": "make_exam_report", "arguments": {}}]}
+{"text": "12번 쫓아내", "expect": []}
+{"text": "11번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 11}}]}
+{"text": "[단서 13:36:08] seat=7 pose=HEAD(0.9s) rf=BURST(R,-56dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "smart_glasses", "level": "check"}}]}
+{"text": "시험 시간 다 됐다, 마무리해", "expect": [{"name": "end_exam", "arguments": {}}]}
+{"text": "[단서 15:30:39] seat=12 pose=SIDE(1.7s) rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "looking", "level": "check"}}]}
+{"text": "[단서 11:23:15] seat=10 pose=DOWN(4.0s) rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "phone", "level": "urgent"}}]}
+{"text": "[단서 15:05:57] seat=5 pose=SIDE(3.8s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 5, "type": "looking", "level": "check"}}]}
+{"text": "[단서 17:32:20] seat=7 pose=DOWN(4.6s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "phone", "level": "check"}}]}
+{"text": "사이렌 울려줘", "expect": []}
+{"text": "알림 전부 초기화해 줘", "expect": [{"name": "clear_all", "arguments": {}}]}
+{"text": "5번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 5}}]}
+{"text": "[단서 12:59:27] seat=11 pose=DOWN(4.6s) rf=BURST(R,-44dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "phone", "level": "urgent"}}]}
+{"text": "[단서 09:52:15] seat=12 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "9번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 9}}]}
+{"text": "[단서 11:45:10] seat=10 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 16:24:37] seat=1 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "5열 종대, 줄마다 1명", "expect": [{"name": "build_seat_map", "arguments": {"rows": 5, "cols": 1}}]}
+{"text": "[단서 11:40:41] seat=8 pose=HEAD(2.5s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 8, "type": "smart_glasses"}}]}
+{"text": "[단서 11:35:05] seat=2 pose=SIDE(0.8s) rf=BURST(C,-46dBm) ble=NEW(-51dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "looking", "level": "urgent"}}]}
+{"text": "[단서 15:52:33] seat=1 pose=HEAD(2.3s) rf=BURST(R,-51dBm) ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "smart_glasses", "level": "urgent"}}]}
+{"text": "[단서 15:54:40] seat=12 pose=NONE rf=NONE ble=NEW(-79dBm) phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "phone", "level": "urgent"}}]}
+{"text": "[단서 11:40:37] seat=1 pose=HEAD(4.5s) rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "smart_glasses", "level": "urgent"}}]}
+{"text": "[단서 14:50:34] seat=5 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "반가워", "expect": []}
+{"text": "종료할게, 수고했어 끝내자", "expect": [{"name": "end_exam", "arguments": {}}]}
+{"text": "감독 결과 문서로 뽑아줘", "expect": [{"name": "make_exam_report", "arguments": {}}]}
+{"text": "[단서 15:47:36] seat=6 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 10:58:07] seat=2 pose=DOWN(1.1s) rf=BURST(C,-59dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "phone", "level": "check"}}]}
+{"text": "10명 들어왔어. 시험 들어가자", "expect": [{"name": "start_exam", "arguments": {"seats": 10}}]}
+{"text": "[단서 17:04:03] seat=7 pose=SIDE(1.1s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 7, "type": "looking"}}]}
+{"text": "[단서 10:08:57] seat=6 pose=NONE rf=BURST(L,-72dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "hidden_camera", "level": "check"}}]}
+{"text": "4번 학번 알려줘", "expect": []}
+{"text": "[단서 09:16:50] seat=6 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "한 줄에 5자리씩 2줄로 배치돼 있어", "expect": [{"name": "build_seat_map", "arguments": {"rows": 2, "cols": 5}}]}
+{"text": "7번은 정상이었어", "expect": [{"name": "clear_alert", "arguments": {"seat": 7}}]}
+{"text": "[단서 14:16:14] seat=4 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 16:02:05] seat=12 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "56번은 정상이었어", "expect": [{"name": "clear_alert", "arguments": {"seat": 56}}]}
+{"text": "[단서 13:22:32] seat=7 pose=HEAD(7.8s) rf=BURST(L,-51dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "smart_glasses", "level": "urgent"}}]}
+{"text": "[단서 14:23:57] seat=10 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "3번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 3}}]}
+{"text": "[단서 12:44:17] seat=12 pose=DOWN(3.9s) rf=NONE ble=NEW(-67dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "phone", "level": "urgent"}}]}
+{"text": "[단서 17:04:05] seat=2 pose=DOWN(5.1s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "phone", "level": "check"}}]}
+{"text": "[단서 15:14:01] seat=7 pose=HEAD(1.7s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 7, "type": "smart_glasses"}}]}
+{"text": "[단서 15:22:07] seat=5 pose=NONE rf=BURST(L,-64dBm) ble=NEW(-57dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 5, "type": "hidden_camera", "level": "urgent"}}]}
+{"text": "한 줄에 6자리씩 4줄로 배치돼 있어", "expect": [{"name": "build_seat_map", "arguments": {"rows": 4, "cols": 6}}]}
+{"text": "12번 풀어줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 12}}]}
+{"text": "[단서 17:15:51] seat=8 pose=DOWN(7.0s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 8, "type": "phone", "level": "check"}}]}
+{"text": "[단서 11:43:32] seat=9 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "오늘도 잘 부탁해", "expect": []}
+{"text": "1번 학번 알려줘", "expect": []}
+{"text": "[단서 11:46:59] seat=9 pose=SIDE(2.3s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "looking", "level": "check"}}]}
+{"text": "[단서 09:36:53] seat=2 pose=HEAD(4.3s) rf=NONE ble=NEW(-77dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "earphone", "level": "urgent"}}]}
+{"text": "2번 좌석 표시 지워줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 2}}]}
+{"text": "이 폰 감독관용으로 등록", "expect": [{"name": "register_proctor_device", "arguments": {}}]}
+{"text": "10번은 정상이었어", "expect": [{"name": "clear_alert", "arguments": {"seat": 10}}]}
+{"text": "[단서 13:13:48] seat=2 pose=SIDE(5.1s) rf=NONE ble=NEW(-68dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "looking", "level": "urgent"}}]}
+{"text": "[단서 15:09:03] seat=7 pose=HEAD(4.1s) rf=NONE ble=NEW(-73dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "earphone", "level": "urgent"}}]}
+{"text": "[단서 11:01:55] seat=4 pose=HEAD(7.8s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 09:02:26] seat=1 pose=NONE rf=NONE ble=NEW(-46dBm) phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "phone", "level": "urgent"}}]}
+{"text": "감독하는 내 핸드폰은 탐지하지 마", "expect": [{"name": "register_proctor_device", "arguments": {}}]}
+{"text": "[단서 17:37:42] seat=12 pose=NONE rf=NONE ble=NEW(-70dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "earphone", "level": "check"}}]}
+{"text": "4번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 4}}]}
+{"text": "[단서 09:51:19] seat=3 pose=HEAD(3.9s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 3, "type": "smart_glasses", "level": "check"}}]}
+{"text": "10번 쫓아내", "expect": []}
+{"text": "[단서 13:15:30] seat=10 pose=NONE rf=BURST(R,-42dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "hidden_camera", "level": "check"}}]}
+{"text": "[단서 17:11:55] seat=7 pose=HEAD(4.6s) rf=NONE ble=NEW(-75dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "earphone", "level": "urgent"}}]}
+{"text": "5번 쫓아내", "expect": []}
+{"text": "[단서 14:35:27] seat=11 pose=SIDE(1.4s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 11, "type": "looking"}}]}
+{"text": "[단서 09:16:15] seat=8 pose=SIDE(1.5s) rf=BURST(R,-45dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 8, "type": "looking", "level": "check"}}]}
+{"text": "[단서 16:19:07] seat=12 pose=NONE rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "phone", "level": "check"}}]}
+{"text": "[단서 17:06:07] seat=1 pose=NONE rf=BURST(R,-54dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "hidden_camera", "level": "check"}}]}
+{"text": "9번 아무래도 남의 답안 보기 쓰는 듯, 표시 부탁", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "looking", "level": "check"}}]}
+{"text": "84번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 84}}]}
+{"text": "[단서 11:27:32] seat=4 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 17:44:21] seat=6 pose=SIDE(6.0s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "looking", "level": "check"}}]}
+{"text": "[단서 17:01:48] seat=8 pose=SIDE(5.5s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 8, "type": "looking", "level": "check"}}]}
+{"text": "[단서 13:37:27] seat=6 pose=DOWN(3.1s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "phone", "level": "check"}}]}
+{"text": "8번 풀어줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 8}}]}
+{"text": "8번에 블루투스 이어폰 의심 표시", "expect": [{"name": "alert_proctor", "arguments": {"seat": 8, "type": "earphone", "level": "check"}}]}
+{"text": "[단서 13:36:36] seat=1 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 15:52:51] seat=8 pose=HEAD(1.2s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 8, "type": "smart_glasses"}}]}
+{"text": "[단서 16:58:13] seat=6 pose=HEAD(5.5s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "smart_glasses", "level": "check"}}]}
+{"text": "조명 꺼줘", "expect": []}
+{"text": "5열 종대, 줄마다 4명", "expect": [{"name": "build_seat_map", "arguments": {"rows": 5, "cols": 4}}]}
+{"text": "한 줄에 3자리씩 6줄로 배치돼 있어", "expect": [{"name": "build_seat_map", "arguments": {"rows": 6, "cols": 3}}]}
+{"text": "[단서 16:26:10] seat=8 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 16:29:34] seat=7 pose=DOWN(0.7s) rf=BURST(C,-40dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "phone", "level": "check"}}]}
+{"text": "카메라 녹화 시작해", "expect": []}
+{"text": "[단서 09:34:01] seat=2 pose=SIDE(0.6s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 2, "type": "looking"}}]}
+{"text": "[단서 16:41:18] seat=10 pose=HEAD(2.9s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 10, "type": "smart_glasses"}}]}
+{"text": "41번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 41}}]}
+{"text": "[단서 10:42:58] seat=3 pose=SIDE(3.8s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 3, "type": "looking", "level": "check"}}]}
+{"text": "알림 온 좌석 다시 보여줄래?", "expect": [{"name": "show_alerts", "arguments": {}}]}
+{"text": "[단서 12:22:23] seat=9 pose=HEAD(1.4s) rf=NONE ble=NEW(-77dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "earphone", "level": "check"}}]}
+{"text": "[단서 13:06:49] seat=5 pose=NONE rf=NONE ble=NEW(-62dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 5, "type": "earphone", "level": "check"}}]}
+{"text": "[단서 14:23:15] seat=11 pose=HEAD(5.2s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 10:07:39] seat=8 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "시험 개시, 인원 11", "expect": [{"name": "start_exam", "arguments": {"seats": 11}}]}
+{"text": "7번 좌석 표시 지워줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 7}}]}
+{"text": "[단서 17:20:42] seat=9 pose=NONE rf=BURST(C,-45dBm) ble=NEW(-66dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "hidden_camera", "level": "urgent"}}]}
+{"text": "[단서 11:03:12] seat=9 pose=SIDE(4.9s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "looking", "level": "check"}}]}
+{"text": "[단서 16:49:49] seat=9 pose=NONE rf=BURST(L,-40dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "hidden_camera", "level": "check"}}]}
+{"text": "11번 풀어줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 11}}]}
+{"text": "10번 아무래도 AI 안경 쓰는 듯, 표시 부탁", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 12:02:40] seat=6 pose=SIDE(4.4s) rf=BURST(R,-50dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "looking", "level": "urgent"}}]}
+{"text": "[단서 16:22:17] seat=11 pose=NONE rf=BURST(L,-64dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "hidden_camera", "level": "check"}}]}
+{"text": "[단서 10:44:57] seat=3 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 09:46:07] seat=11 pose=DOWN(5.0s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "phone", "level": "check"}}]}
+{"text": "어느 자리가 걸렸는지 다시 띄워줘", "expect": [{"name": "show_alerts", "arguments": {}}]}
+{"text": "[단서 17:46:17] seat=1 pose=DOWN(2.1s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 1, "type": "phone"}}]}
+{"text": "[단서 09:28:18] seat=2 pose=SIDE(5.5s) rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "looking", "level": "urgent"}}]}
+{"text": "[단서 10:29:48] seat=1 pose=HEAD(1.4s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 1, "type": "smart_glasses"}}]}
+{"text": "[단서 11:48:37] seat=11 pose=DOWN(1.4s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 11, "type": "phone"}}]}
+{"text": "[단서 16:07:54] seat=8 pose=NONE rf=BURST(L,-56dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 8, "type": "hidden_camera", "level": "check"}}]}
+{"text": "[단서 09:36:45] seat=7 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 14:45:06] seat=5 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "52번 좌석 표시 지워줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 52}}]}
+{"text": "6번 쫓아내", "expect": []}
+{"text": "[단서 11:59:31] seat=9 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 13:48:23] seat=2 pose=SIDE(0.9s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 2, "type": "looking"}}]}
+{"text": "[단서 14:47:49] seat=6 pose=HEAD(2.4s) rf=BURST(R,-50dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 09:17:58] seat=8 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 09:26:09] seat=4 pose=NONE rf=BURST(C,-62dBm) ble=NEW(-76dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "hidden_camera", "level": "urgent"}}]}
+{"text": "[단서 16:19:09] seat=9 pose=NONE rf=BURST(C,-44dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 9, "type": "hidden_camera", "level": "check"}}]}
+{"text": "[단서 16:04:55] seat=12 pose=DOWN(1.6s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 12, "type": "phone"}}]}
+{"text": "한 줄에 2자리씩 1줄로 배치돼 있어", "expect": [{"name": "build_seat_map", "arguments": {"rows": 1, "cols": 2}}]}
+{"text": "5번 아무래도 블루투스 이어폰 쓰는 듯, 표시 부탁", "expect": [{"name": "alert_proctor", "arguments": {"seat": 5, "type": "earphone", "level": "check"}}]}
+{"text": "66번은 정상이었어", "expect": [{"name": "clear_alert", "arguments": {"seat": 66}}]}
+{"text": "[단서 10:56:18] seat=7 pose=NONE rf=BURST(L,-47dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "hidden_camera", "level": "check"}}]}
+{"text": "[단서 17:20:33] seat=10 pose=NONE rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "phone", "level": "check"}}]}
+{"text": "[단서 17:50:44] seat=1 pose=HEAD(3.2s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 16:12:07] seat=9 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 17:52:56] seat=2 pose=SIDE(1.5s) rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "looking", "level": "check"}}]}
+{"text": "[단서 16:57:34] seat=10 pose=HEAD(3.4s) rf=BURST(R,-75dBm) ble=NEW(-50dBm) phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "earphone", "level": "urgent"}}]}
+{"text": "[단서 14:47:45] seat=4 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 12:03:51] seat=10 pose=DOWN(5.4s) rf=BURST(L,-71dBm) ble=NEW(-64dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "phone", "level": "urgent"}}]}
+{"text": "[단서 17:48:34] seat=4 pose=NONE rf=BURST(R,-40dBm) ble=NEW(-73dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "hidden_camera", "level": "urgent"}}]}
+{"text": "[단서 17:39:47] seat=9 pose=DOWN(1.0s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 9, "type": "phone"}}]}
+{"text": "[단서 11:21:41] seat=3 pose=HEAD(5.1s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 3, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 16:01:46] seat=10 pose=HEAD(7.5s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 10, "type": "smart_glasses", "level": "check"}}]}
+{"text": "95번은 정상이었어", "expect": [{"name": "clear_alert", "arguments": {"seat": 95}}]}
+{"text": "[단서 11:22:50] seat=11 pose=NONE rf=NONE ble=NEW(-70dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "earphone", "level": "check"}}]}
+{"text": "[단서 15:34:05] seat=4 pose=HEAD(2.8s) rf=BURST(R,-61dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 16:28:10] seat=3 pose=DOWN(1.9s) rf=BURST(C,-42dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 3, "type": "phone", "level": "check"}}]}
+{"text": "3번 학번 알려줘", "expect": []}
+{"text": "[단서 10:38:17] seat=4 pose=SIDE(2.0s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "looking", "level": "check"}}]}
+{"text": "[단서 16:25:00] seat=6 pose=SIDE(3.8s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 6, "type": "looking", "level": "check"}}]}
+{"text": "표시된 거 싹 다 없애줘", "expect": [{"name": "clear_all", "arguments": {}}]}
+{"text": "[단서 10:27:20] seat=3 pose=NONE rf=BURST(L,-73dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 3, "type": "hidden_camera", "level": "check"}}]}
+{"text": "[단서 17:40:51] seat=12 pose=SIDE(3.1s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "looking", "level": "check"}}]}
+{"text": "47번 학생 봤는데 별일 아니야", "expect": [{"name": "clear_alert", "arguments": {"seat": 47}}]}
+{"text": "[단서 16:23:56] seat=1 pose=NONE rf=BURST(L,-65dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "hidden_camera", "level": "check"}}]}
+{"text": "응시생 14명이고 이제 시작할게", "expect": [{"name": "start_exam", "arguments": {"seats": 14}}]}
+{"text": "[단서 16:42:31] seat=7 pose=NONE rf=NONE ble=NONE phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "phone", "level": "check"}}]}
+{"text": "[단서 17:42:52] seat=7 pose=SIDE(1.7s) rf=NONE ble=NEW(-50dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "looking", "level": "check"}}]}
+{"text": "[단서 10:36:31] seat=3 pose=DOWN(5.8s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 3, "type": "phone", "level": "check"}}]}
+{"text": "[단서 09:56:03] seat=3 pose=DOWN(1.3s) rf=NONE ble=NONE phone=no", "expect": [{"name": "log_only", "arguments": {"seat": 3, "type": "phone"}}]}
+{"text": "[단서 09:08:51] seat=12 pose=SIDE(3.4s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "looking", "level": "check"}}]}
+{"text": "3번 좌석 표시 지워줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 3}}]}
+{"text": "[단서 14:29:57] seat=8 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 16:43:52] seat=2 pose=SIDE(4.3s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 2, "type": "looking", "level": "check"}}]}
+{"text": "[단서 09:36:39] seat=12 pose=HEAD(5.4s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 12:12:59] seat=7 pose=HEAD(3.5s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 7, "type": "smart_glasses", "level": "check"}}]}
+{"text": "[단서 15:43:03] seat=4 pose=NONE rf=BURST(L,-48dBm) ble=NEW(-59dBm) phone=yes", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "phone", "level": "urgent"}}]}
+{"text": "[단서 17:19:41] seat=11 pose=SIDE(4.9s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "looking", "level": "check"}}]}
+{"text": "[단서 17:07:22] seat=8 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "[단서 12:28:44] seat=4 pose=DOWN(2.8s) rf=BURST(L,-40dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "phone", "level": "check"}}]}
+{"text": "[단서 15:55:40] seat=4 pose=NONE rf=BURST(R,-55dBm) ble=NEW(-73dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 4, "type": "hidden_camera", "level": "urgent"}}]}
+{"text": "[단서 15:07:22] seat=1 pose=DOWN(6.5s) rf=NONE ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 1, "type": "phone", "level": "check"}}]}
+{"text": "7번 풀어줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 7}}]}
+{"text": "[단서 16:34:17] seat=8 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "6번 좌석 표시 지워줘", "expect": [{"name": "clear_alert", "arguments": {"seat": 6}}]}
+{"text": "[단서 12:37:14] seat=12 pose=DOWN(1.9s) rf=BURST(C,-54dBm) ble=NONE phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 12, "type": "phone", "level": "check"}}]}
+{"text": "[단서 12:54:29] seat=4 pose=NONE rf=NONE ble=NONE phone=no", "expect": []}
+{"text": "넌 뭐 하는 애야?", "expect": []}
+{"text": "[단서 14:40:58] seat=11 pose=SIDE(1.6s) rf=NONE ble=NEW(-75dBm) phone=no", "expect": [{"name": "alert_proctor", "arguments": {"seat": 11, "type": "looking", "level": "check"}}]}
+{"text": "60번은 정상이었어", "expect": [{"name": "clear_alert", "arguments": {"seat": 60}}]}

@@ -1,0 +1,15 @@
+{"t": 17.51, "time": "16:26:40", "kind": "start_exam", "seats": 2, "source": "키보드"}
+{"t": 47.53, "time": "16:27:10", "kind": "state", "state": "ON"}
+{"t": 78.55, "time": "16:27:41", "kind": "clue", "clue": "[단서 16:27:40] seat=2 pose=DOWN(1.0s) rf=NONE ble=NONE phone=no", "decision": "log_only(seat=2, type=phone)", "source": "LLM", "rule": "log_only(seat=2, type=phone)", "llm_sec": 1.2243976593017578}
+{"t": 78.55, "time": "16:27:41", "kind": "log_only", "seat": 2, "type": "phone", "source": "LLM", "clue": "[단서 16:27:40] seat=2 pose=DOWN(1.0s) rf=NONE ble=NONE phone=no"}
+{"t": 103.9, "time": "16:28:06", "kind": "clue", "clue": "[단서 16:28:05] seat=1 pose=HEAD(6.3s) rf=NONE ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=smart_glasses, level=check)", "llm_sec": 1.024789571762085}
+{"t": 103.9, "time": "16:28:06", "kind": "alert", "seat": 1, "type": "smart_glasses", "level": "check", "source": "LLM", "clue": "[단서 16:28:05] seat=1 pose=HEAD(6.3s) rf=NONE ble=NONE phone=no"}
+{"t": 130.15, "time": "16:28:32", "kind": "clue", "clue": "[단서 16:28:31] seat=2 pose=DOWN(5.2s) rf=NONE ble=NONE phone=no", "decision": "alert_proctor(seat=2, type=phone, level=check)", "source": "LLM", "rule": "alert_proctor(seat=2, type=phone, level=check)", "llm_sec": 0.9752440452575684}
+{"t": 130.15, "time": "16:28:32", "kind": "alert", "seat": 2, "type": "phone", "level": "check", "source": "LLM", "clue": "[단서 16:28:31] seat=2 pose=DOWN(5.2s) rf=NONE ble=NONE phone=no"}
+{"t": 133.18, "time": "16:28:35", "kind": "burst", "side": "L", "rssi": -48, "packets": 46}
+{"t": 137.2, "time": "16:28:39", "kind": "clue", "clue": "[단서 16:28:38] seat=1 pose=NONE rf=BURST(L,-48dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=hidden_camera, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=hidden_camera, level=check)", "llm_sec": 1.02223539352417}
+{"t": 137.2, "time": "16:28:39", "kind": "alert", "seat": 1, "type": "hidden_camera", "level": "check", "source": "LLM", "clue": "[단서 16:28:38] seat=1 pose=NONE rf=BURST(L,-48dBm) ble=NONE phone=no"}
+{"t": 151.19, "time": "16:28:53", "kind": "burst", "side": "L", "rssi": -48, "packets": 98}
+{"t": 155.1, "time": "16:28:57", "kind": "clue", "clue": "[단서 16:28:56] seat=1 pose=NONE rf=BURST(L,-48dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=hidden_camera, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=hidden_camera, level=check)", "llm_sec": 0.9035212993621826}
+{"t": 155.1, "time": "16:28:57", "kind": "alert_suppressed", "seat": 1, "type": "hidden_camera", "level": "check", "why": "이미 같은 알림이 켜져 있음"}
+{"t": 155.49, "time": "16:28:58", "kind": "end_exam"}

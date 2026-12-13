@@ -1,0 +1,12 @@
+# 큰 파일·개인정보는 올리지 않음
+*.gguf
+*.engine
+*.onnx
+*.pt
+demo_video/
+eye/data/videos/
+*.mp4
+*.avi
+__pycache__/
+*.pyc
+check_camera.jpg

@@ -1,0 +1,12 @@
+{"t": 0.74, "time": "16:13:51", "kind": "start_exam", "seats": 3, "source": "키보드"}
+{"t": 30.75, "time": "16:14:21", "kind": "state", "state": "ON"}
+{"t": 38.26, "time": "16:14:28", "kind": "burst", "side": "L", "rssi": -45, "packets": 53}
+{"t": 39.01, "time": "16:14:29", "kind": "ble_unknown_seat", "dev": "a1rp0d55#1", "rssi": -55}
+{"t": 41.26, "time": "16:14:31", "kind": "clue", "clue": "[단서 16:14:31] seat=1 pose=HEAD(1.0s) rf=BURST(L,-45dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=check)", "source": "규칙", "rule": "alert_proctor(seat=1, type=smart_glasses, level=check)", "llm_sec": null}
+{"t": 41.26, "time": "16:14:31", "kind": "alert", "seat": 1, "type": "smart_glasses", "level": "check", "source": "규칙", "clue": "[단서 16:14:31] seat=1 pose=HEAD(1.0s) rf=BURST(L,-45dBm) ble=NONE phone=no"}
+{"t": 45.76, "time": "16:14:36", "kind": "clue", "clue": "[단서 16:14:36] seat=1 pose=HEAD(5.0s) rf=BURST(L,-45dBm) ble=NEW(-56dBm) phone=no", "decision": "alert_proctor(seat=1, type=earphone, level=urgent)", "source": "규칙", "rule": "alert_proctor(seat=1, type=earphone, level=urgent)", "llm_sec": null}
+{"t": 45.76, "time": "16:14:36", "kind": "alert", "seat": 1, "type": "earphone", "level": "urgent", "source": "규칙", "clue": "[단서 16:14:36] seat=1 pose=HEAD(5.0s) rf=BURST(L,-45dBm) ble=NEW(-56dBm) phone=no"}
+{"t": 56.27, "time": "16:14:46", "kind": "burst", "side": "R", "rssi": -63, "packets": 29}
+{"t": 59.27, "time": "16:14:49", "kind": "clue", "clue": "[단서 16:14:49] seat=3 pose=NONE rf=BURST(R,-63dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=3, type=hidden_camera, level=check)", "source": "규칙", "rule": "alert_proctor(seat=3, type=hidden_camera, level=check)", "llm_sec": null}
+{"t": 59.27, "time": "16:14:49", "kind": "alert", "seat": 3, "type": "hidden_camera", "level": "check", "source": "규칙", "clue": "[단서 16:14:49] seat=3 pose=NONE rf=BURST(R,-63dBm) ble=NONE phone=no"}
+{"t": 70.56, "time": "16:15:00", "kind": "end_exam"}

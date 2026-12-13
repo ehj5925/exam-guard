@@ -1,0 +1,13 @@
+{"t": 18.87, "time": "17:30:35", "kind": "start_exam", "seats": 2, "source": "감독관 말"}
+{"t": 48.9, "time": "17:31:05", "kind": "state", "state": "ON"}
+{"t": 103.24, "time": "17:31:59", "kind": "clue", "clue": "[단서 17:31:58] seat=1 pose=HEAD(5.3s) rf=NONE ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=smart_glasses, level=check)", "llm_sec": 1.004183292388916}
+{"t": 103.26, "time": "17:31:59", "kind": "alert", "seat": 1, "type": "smart_glasses", "level": "check", "source": "LLM", "clue": "[단서 17:31:58] seat=1 pose=HEAD(5.3s) rf=NONE ble=NONE phone=no"}
+{"t": 111.23, "time": "17:32:07", "kind": "burst", "side": "L", "rssi": -45, "packets": 36}
+{"t": 115.22, "time": "17:32:11", "kind": "clue", "clue": "[단서 17:32:10] seat=1 pose=HEAD(17.0s) rf=BURST(L,-45dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=smart_glasses, level=urgent)", "llm_sec": 0.9856321811676025}
+{"t": 115.22, "time": "17:32:11", "kind": "alert_suppressed", "seat": 1, "type": "smart_glasses", "level": "check", "why": "이미 같은 알림이 켜져 있음"}
+{"t": 117.25, "time": "17:32:13", "kind": "burst", "side": "L", "rssi": -46, "packets": 34}
+{"t": 121.27, "time": "17:32:17", "kind": "clue", "clue": "[단서 17:32:16] seat=1 pose=HEAD(17.0s) rf=BURST(L,-45dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=smart_glasses, level=urgent)", "llm_sec": 1.0216023921966553}
+{"t": 121.27, "time": "17:32:17", "kind": "alert_suppressed", "seat": 1, "type": "smart_glasses", "level": "check", "why": "이미 같은 알림이 켜져 있음"}
+{"t": 129.71, "time": "17:32:26", "kind": "clue", "clue": "[단서 17:32:25] seat=2 pose=DOWN(4.2s) rf=NONE ble=NONE phone=no", "decision": "alert_proctor(seat=2, type=phone, level=check)", "source": "LLM", "rule": "alert_proctor(seat=2, type=phone, level=check)", "llm_sec": 0.9450244903564453}
+{"t": 129.74, "time": "17:32:26", "kind": "alert", "seat": 2, "type": "phone", "level": "check", "source": "LLM", "clue": "[단서 17:32:25] seat=2 pose=DOWN(4.2s) rf=NONE ble=NONE phone=no"}
+{"t": 147.8, "time": "17:32:44", "kind": "end_exam"}

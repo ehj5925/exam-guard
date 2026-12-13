@@ -1,0 +1,9 @@
+ultralytics
+scikit-learn
+pandas
+joblib
+numpy
+matplotlib
+pyserial
+bleak
+requests

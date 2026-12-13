@@ -1,0 +1,16 @@
+{"t": 20.04, "time": "17:50:55", "kind": "start_exam", "seats": 2, "source": "감독관 말"}
+{"t": 50.15, "time": "17:51:26", "kind": "state", "state": "ON"}
+{"t": 64.16, "time": "17:51:40", "kind": "burst", "side": "L", "rssi": -33, "packets": 50}
+{"t": 67.89, "time": "17:51:43", "kind": "clue", "clue": "[단서 17:51:42] seat=1 pose=DOWN(5.3s) rf=BURST(L,-33dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=phone, level=urgent)", "source": "LLM", "rule": "alert_proctor(seat=1, type=phone, level=urgent)", "llm_sec": 0.9501228332519531}
+{"t": 67.89, "time": "17:51:43", "kind": "alert", "seat": 1, "type": "phone", "level": "urgent", "source": "LLM", "clue": "[단서 17:51:42] seat=1 pose=DOWN(5.3s) rf=BURST(L,-33dBm) ble=NONE phone=no"}
+{"t": 93.43, "time": "17:52:09", "kind": "clue", "clue": "[단서 17:52:08] seat=1 pose=SIDE(3.1s) rf=NONE ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=looking, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=looking, level=check)", "llm_sec": 0.9371294975280762}
+{"t": 93.43, "time": "17:52:09", "kind": "alert_suppressed", "seat": 1, "type": "looking", "level": "check", "why": "더 급한 알림(휴대폰, 빨리 확인)이 이미 켜져 있음"}
+{"t": 102.98, "time": "17:52:18", "kind": "clue", "clue": "[단서 17:52:17] seat=1 pose=HEAD(5.3s) rf=NONE ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=smart_glasses, level=check)", "llm_sec": 0.9745705127716064}
+{"t": 102.98, "time": "17:52:18", "kind": "alert_suppressed", "seat": 1, "type": "smart_glasses", "level": "check", "why": "더 급한 알림(휴대폰, 빨리 확인)이 이미 켜져 있음"}
+{"t": 112.03, "time": "17:52:27", "kind": "burst", "side": "L", "rssi": -50, "packets": 37}
+{"t": 116.06, "time": "17:52:31", "kind": "clue", "clue": "[단서 17:52:30] seat=1 pose=HEAD(19.2s) rf=BURST(L,-50dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=smart_glasses, level=urgent)", "source": "LLM", "rule": "alert_proctor(seat=1, type=smart_glasses, level=urgent)", "llm_sec": 0.9936251640319824}
+{"t": 116.08, "time": "17:52:31", "kind": "alert", "seat": 1, "type": "smart_glasses", "level": "urgent", "source": "LLM", "clue": "[단서 17:52:30] seat=1 pose=HEAD(19.2s) rf=BURST(L,-50dBm) ble=NONE phone=no"}
+{"t": 127.07, "time": "17:52:42", "kind": "burst", "side": "L", "rssi": -49, "packets": 36}
+{"t": 131.09, "time": "17:52:47", "kind": "clue", "clue": "[단서 17:52:46] seat=1 pose=NONE rf=BURST(L,-49dBm) ble=NONE phone=no", "decision": "alert_proctor(seat=1, type=hidden_camera, level=check)", "source": "LLM", "rule": "alert_proctor(seat=1, type=hidden_camera, level=check)", "llm_sec": 0.9880225658416748}
+{"t": 131.09, "time": "17:52:47", "kind": "alert_suppressed", "seat": 1, "type": "hidden_camera", "level": "check", "why": "더 급한 알림(스마트 글래스, 빨리 확인)이 이미 켜져 있음"}
+{"t": 163.7, "time": "17:53:19", "kind": "end_exam"}

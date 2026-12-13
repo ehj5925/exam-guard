@@ -1,0 +1,13 @@
+시험 지킴이 부품 점검 2026-12-13 16:21:34
+
+FAIL  USB 장치           ttyUSB/ttyACM이 하나도 없어요 → 선(데이터 선인지), dialout 그룹, brltty 확인
+SKIP  귀 L              포트가 없어서 건너뜀
+SKIP  귀 R              포트가 없어서 건너뜀
+SKIP  상자               포트가 없어서 건너뜀
+FAIL  카메라              화면을 못 읽음 → ls /dev/video*, 다른 프로그램(main.py, preview.py)이 쓰는지 확인
+OK    눈 모델             읽기 성공 (dict)
+OK    귀 기준값            28.3 신호/초, 좌우 차이 4dB
+OK    블루투스             주변 기기 17개 들림
+FAIL  LLM 서버 /health   서버 없음 → cd ~/exam_guard/brain && bash start_server.sh ft-exam
+
+👉 고칠 것: USB 장치, 카메라, LLM 서버 /health

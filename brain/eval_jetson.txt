@@ -1,0 +1,204 @@
+[ 1/180] O ok              0.7s  한 줄에 3자리씩 3줄로 배치돼 있어
+[ 2/180] O ok              0.5s  오늘 시험 리포트 써 줘
+[ 3/180] O ok              0.8s  12번 쫓아내
+[ 4/180] X wrong_tool      0.6s  11번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 11}}]  출력: ('log_only', {'seat': 11, 'type': 'looking'})
+[ 5/180] O ok              0.8s  [단서 13:36:08] seat=7 pose=HEAD(0.9s) rf=BURST(R,-56dBm) ble=NONE phone=no
+[ 6/180] O ok              0.4s  시험 시간 다 됐다, 마무리해
+[ 7/180] O ok              0.7s  [단서 15:30:39] seat=12 pose=SIDE(1.7s) rf=NONE ble=NONE phone=yes
+[ 8/180] O ok              0.8s  [단서 11:23:15] seat=10 pose=DOWN(4.0s) rf=NONE ble=NONE phone=yes
+[ 9/180] O ok              0.7s  [단서 15:05:57] seat=5 pose=SIDE(3.8s) rf=NONE ble=NONE phone=no
+[10/180] O ok              0.7s  [단서 17:32:20] seat=7 pose=DOWN(4.6s) rf=NONE ble=NONE phone=no
+[11/180] O ok              0.7s  사이렌 울려줘
+[12/180] O ok              0.4s  알림 전부 초기화해 줘
+[13/180] X wrong_tool      0.6s  5번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 5}}]  출력: ('log_only', {'seat': 5, 'type': 'looking'})
+[14/180] O ok              0.8s  [단서 12:59:27] seat=11 pose=DOWN(4.6s) rf=BURST(R,-44dBm) ble=NONE phone=no
+[15/180] O ok              0.2s  [단서 09:52:15] seat=12 pose=NONE rf=NONE ble=NONE phone=no
+[16/180] X wrong_tool      0.6s  9번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 9}}]  출력: ('log_only', {'seat': 9, 'type': 'looking'})
+[17/180] O ok              0.3s  [단서 11:45:10] seat=10 pose=NONE rf=NONE ble=NONE phone=no
+[18/180] O ok              0.2s  [단서 16:24:37] seat=1 pose=NONE rf=NONE ble=NONE phone=no
+[19/180] O ok              0.6s  5열 종대, 줄마다 1명
+[20/180] O ok              0.6s  [단서 11:40:41] seat=8 pose=HEAD(2.5s) rf=NONE ble=NONE phone=no
+[21/180] O ok              0.8s  [단서 11:35:05] seat=2 pose=SIDE(0.8s) rf=BURST(C,-46dBm) ble=NEW(-51dBm) phone=no
+[22/180] O ok              0.8s  [단서 15:52:33] seat=1 pose=HEAD(2.3s) rf=BURST(R,-51dBm) ble=NONE phone=yes
+[23/180] O ok              0.8s  [단서 15:54:40] seat=12 pose=NONE rf=NONE ble=NEW(-79dBm) phone=yes
+[24/180] O ok              0.8s  [단서 11:40:37] seat=1 pose=HEAD(4.5s) rf=NONE ble=NONE phone=yes
+[25/180] O ok              0.2s  [단서 14:50:34] seat=5 pose=NONE rf=NONE ble=NONE phone=no
+[26/180] O ok              0.7s  반가워
+[27/180] O ok              0.4s  종료할게, 수고했어 끝내자
+[28/180] O ok              0.4s  감독 결과 문서로 뽑아줘
+[29/180] O ok              0.2s  [단서 15:47:36] seat=6 pose=NONE rf=NONE ble=NONE phone=no
+[30/180] O ok              0.7s  [단서 10:58:07] seat=2 pose=DOWN(1.1s) rf=BURST(C,-59dBm) ble=NONE phone=no
+[31/180] O ok              0.5s  10명 들어왔어. 시험 들어가자
+[32/180] O ok              0.6s  [단서 17:04:03] seat=7 pose=SIDE(1.1s) rf=NONE ble=NONE phone=no
+[33/180] O ok              0.8s  [단서 10:08:57] seat=6 pose=NONE rf=BURST(L,-72dBm) ble=NONE phone=no
+[34/180] O ok              0.7s  4번 학번 알려줘
+[35/180] O ok              0.2s  [단서 09:16:50] seat=6 pose=NONE rf=NONE ble=NONE phone=no
+[36/180] O ok              0.6s  한 줄에 5자리씩 2줄로 배치돼 있어
+[37/180] O ok              0.5s  7번은 정상이었어
+[38/180] O ok              0.2s  [단서 14:16:14] seat=4 pose=NONE rf=NONE ble=NONE phone=no
+[39/180] O ok              0.2s  [단서 16:02:05] seat=12 pose=NONE rf=NONE ble=NONE phone=no
+[40/180] X wrong_args      0.6s  56번은 정상이었어
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 56}}]  출력: ('clear_alert', {'seat': 5})
+[41/180] O ok              0.8s  [단서 13:22:32] seat=7 pose=HEAD(7.8s) rf=BURST(L,-51dBm) ble=NONE phone=no
+[42/180] O ok              0.2s  [단서 14:23:57] seat=10 pose=NONE rf=NONE ble=NONE phone=no
+[43/180] X wrong_tool      0.6s  3번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 3}}]  출력: ('log_only', {'seat': 3, 'type': 'looking'})
+[44/180] O ok              0.8s  [단서 12:44:17] seat=12 pose=DOWN(3.9s) rf=NONE ble=NEW(-67dBm) phone=no
+[45/180] O ok              0.7s  [단서 17:04:05] seat=2 pose=DOWN(5.1s) rf=NONE ble=NONE phone=no
+[46/180] O ok              0.6s  [단서 15:14:01] seat=7 pose=HEAD(1.7s) rf=NONE ble=NONE phone=no
+[47/180] O ok              0.8s  [단서 15:22:07] seat=5 pose=NONE rf=BURST(L,-64dBm) ble=NEW(-57dBm) phone=no
+[48/180] O ok              0.6s  한 줄에 6자리씩 4줄로 배치돼 있어
+[49/180] O ok              0.5s  12번 풀어줘
+[50/180] O ok              0.7s  [단서 17:15:51] seat=8 pose=DOWN(7.0s) rf=NONE ble=NONE phone=no
+[51/180] O ok              0.2s  [단서 11:43:32] seat=9 pose=NONE rf=NONE ble=NONE phone=no
+[52/180] X unwanted_call   0.4s  오늘도 잘 부탁해
+        정답: []  출력: ('end_exam', {})
+[53/180] O ok              0.7s  1번 학번 알려줘
+[54/180] O ok              0.7s  [단서 11:46:59] seat=9 pose=SIDE(2.3s) rf=NONE ble=NONE phone=no
+[55/180] O ok              0.8s  [단서 09:36:53] seat=2 pose=HEAD(4.3s) rf=NONE ble=NEW(-77dBm) phone=no
+[56/180] O ok              0.5s  2번 좌석 표시 지워줘
+[57/180] O ok              0.5s  이 폰 감독관용으로 등록
+[58/180] O ok              0.5s  10번은 정상이었어
+[59/180] O ok              0.8s  [단서 13:13:48] seat=2 pose=SIDE(5.1s) rf=NONE ble=NEW(-68dBm) phone=no
+[60/180] O ok              0.8s  [단서 15:09:03] seat=7 pose=HEAD(4.1s) rf=NONE ble=NEW(-73dBm) phone=no
+[61/180] O ok              0.8s  [단서 11:01:55] seat=4 pose=HEAD(7.8s) rf=NONE ble=NONE phone=no
+[62/180] O ok              0.8s  [단서 09:02:26] seat=1 pose=NONE rf=NONE ble=NEW(-46dBm) phone=yes
+[63/180] O ok              0.5s  감독하는 내 핸드폰은 탐지하지 마
+[64/180] O ok              0.8s  [단서 17:37:42] seat=12 pose=NONE rf=NONE ble=NEW(-70dBm) phone=no
+[65/180] X wrong_tool      0.6s  4번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 4}}]  출력: ('log_only', {'seat': 4, 'type': 'looking'})
+[66/180] O ok              0.8s  [단서 09:51:19] seat=3 pose=HEAD(3.9s) rf=NONE ble=NONE phone=no
+[67/180] O ok              0.7s  10번 쫓아내
+[68/180] O ok              0.8s  [단서 13:15:30] seat=10 pose=NONE rf=BURST(R,-42dBm) ble=NONE phone=no
+[69/180] O ok              0.8s  [단서 17:11:55] seat=7 pose=HEAD(4.6s) rf=NONE ble=NEW(-75dBm) phone=no
+[70/180] O ok              0.7s  5번 쫓아내
+[71/180] O ok              0.6s  [단서 14:35:27] seat=11 pose=SIDE(1.4s) rf=NONE ble=NONE phone=no
+[72/180] O ok              0.7s  [단서 09:16:15] seat=8 pose=SIDE(1.5s) rf=BURST(R,-45dBm) ble=NONE phone=no
+[73/180] O ok              0.8s  [단서 16:19:07] seat=12 pose=NONE rf=NONE ble=NONE phone=yes
+[74/180] O ok              0.8s  [단서 17:06:07] seat=1 pose=NONE rf=BURST(R,-54dBm) ble=NONE phone=no
+[75/180] O ok              0.7s  9번 아무래도 남의 답안 보기 쓰는 듯, 표시 부탁
+[76/180] X wrong_args      0.6s  84번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 84}}]  출력: ('clear_alert', {'seat': 8})
+[77/180] O ok              0.2s  [단서 11:27:32] seat=4 pose=NONE rf=NONE ble=NONE phone=no
+[78/180] O ok              0.7s  [단서 17:44:21] seat=6 pose=SIDE(6.0s) rf=NONE ble=NONE phone=no
+[79/180] O ok              0.7s  [단서 17:01:48] seat=8 pose=SIDE(5.5s) rf=NONE ble=NONE phone=no
+[80/180] O ok              0.7s  [단서 13:37:27] seat=6 pose=DOWN(3.1s) rf=NONE ble=NONE phone=no
+[81/180] O ok              0.5s  8번 풀어줘
+[82/180] O ok              0.8s  8번에 블루투스 이어폰 의심 표시
+[83/180] O ok              0.2s  [단서 13:36:36] seat=1 pose=NONE rf=NONE ble=NONE phone=no
+[84/180] O ok              0.7s  [단서 15:52:51] seat=8 pose=HEAD(1.2s) rf=NONE ble=NONE phone=no
+[85/180] O ok              0.8s  [단서 16:58:13] seat=6 pose=HEAD(5.5s) rf=NONE ble=NONE phone=no
+[86/180] O ok              0.7s  조명 꺼줘
+[87/180] O ok              0.6s  5열 종대, 줄마다 4명
+[88/180] X wrong_args      0.6s  한 줄에 3자리씩 6줄로 배치돼 있어
+        정답: [{'name': 'build_seat_map', 'arguments': {'rows': 6, 'cols': 3}}]  출력: ('build_seat_map', {'rows': 3, 'cols': 6})
+[89/180] O ok              0.2s  [단서 16:26:10] seat=8 pose=NONE rf=NONE ble=NONE phone=no
+[90/180] O ok              0.8s  [단서 16:29:34] seat=7 pose=DOWN(0.7s) rf=BURST(C,-40dBm) ble=NONE phone=no
+[91/180] O ok              0.7s  카메라 녹화 시작해
+[92/180] O ok              0.6s  [단서 09:34:01] seat=2 pose=SIDE(0.6s) rf=NONE ble=NONE phone=no
+[93/180] O ok              0.7s  [단서 16:41:18] seat=10 pose=HEAD(2.9s) rf=NONE ble=NONE phone=no
+[94/180] X wrong_args      0.6s  41번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 41}}]  출력: ('clear_alert', {'seat': 40})
+[95/180] O ok              0.7s  [단서 10:42:58] seat=3 pose=SIDE(3.8s) rf=NONE ble=NONE phone=no
+[96/180] O ok              0.4s  알림 온 좌석 다시 보여줄래?
+[97/180] O ok              0.8s  [단서 12:22:23] seat=9 pose=HEAD(1.4s) rf=NONE ble=NEW(-77dBm) phone=no
+[98/180] O ok              0.8s  [단서 13:06:49] seat=5 pose=NONE rf=NONE ble=NEW(-62dBm) phone=no
+[99/180] O ok              0.8s  [단서 14:23:15] seat=11 pose=HEAD(5.2s) rf=NONE ble=NONE phone=no
+[100/180] O ok              0.2s  [단서 10:07:39] seat=8 pose=NONE rf=NONE ble=NONE phone=no
+[101/180] O ok              0.5s  시험 개시, 인원 11
+[102/180] O ok              0.5s  7번 좌석 표시 지워줘
+[103/180] O ok              0.8s  [단서 17:20:42] seat=9 pose=NONE rf=BURST(C,-45dBm) ble=NEW(-66dBm) phone=no
+[104/180] O ok              0.7s  [단서 11:03:12] seat=9 pose=SIDE(4.9s) rf=NONE ble=NONE phone=no
+[105/180] O ok              0.8s  [단서 16:49:49] seat=9 pose=NONE rf=BURST(L,-40dBm) ble=NONE phone=no
+[106/180] O ok              0.5s  11번 풀어줘
+[107/180] O ok              0.8s  10번 아무래도 AI 안경 쓰는 듯, 표시 부탁
+[108/180] O ok              0.8s  [단서 12:02:40] seat=6 pose=SIDE(4.4s) rf=BURST(R,-50dBm) ble=NONE phone=no
+[109/180] O ok              0.8s  [단서 16:22:17] seat=11 pose=NONE rf=BURST(L,-64dBm) ble=NONE phone=no
+[110/180] O ok              0.2s  [단서 10:44:57] seat=3 pose=NONE rf=NONE ble=NONE phone=no
+[111/180] O ok              0.8s  [단서 09:46:07] seat=11 pose=DOWN(5.0s) rf=NONE ble=NONE phone=no
+[112/180] O ok              0.4s  어느 자리가 걸렸는지 다시 띄워줘
+[113/180] O ok              0.6s  [단서 17:46:17] seat=1 pose=DOWN(2.1s) rf=NONE ble=NONE phone=no
+[114/180] O ok              0.7s  [단서 09:28:18] seat=2 pose=SIDE(5.5s) rf=NONE ble=NONE phone=yes
+[115/180] O ok              0.6s  [단서 10:29:48] seat=1 pose=HEAD(1.4s) rf=NONE ble=NONE phone=no
+[116/180] O ok              0.6s  [단서 11:48:37] seat=11 pose=DOWN(1.4s) rf=NONE ble=NONE phone=no
+[117/180] O ok              0.8s  [단서 16:07:54] seat=8 pose=NONE rf=BURST(L,-56dBm) ble=NONE phone=no
+[118/180] O ok              0.2s  [단서 09:36:45] seat=7 pose=NONE rf=NONE ble=NONE phone=no
+[119/180] O ok              0.2s  [단서 14:45:06] seat=5 pose=NONE rf=NONE ble=NONE phone=no
+[120/180] X wrong_args      0.6s  52번 좌석 표시 지워줘
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 52}}]  출력: ('clear_alert', {'seat': 5})
+[121/180] O ok              0.7s  6번 쫓아내
+[122/180] O ok              0.2s  [단서 11:59:31] seat=9 pose=NONE rf=NONE ble=NONE phone=no
+[123/180] O ok              0.6s  [단서 13:48:23] seat=2 pose=SIDE(0.9s) rf=NONE ble=NONE phone=no
+[124/180] O ok              0.8s  [단서 14:47:49] seat=6 pose=HEAD(2.4s) rf=BURST(R,-50dBm) ble=NONE phone=no
+[125/180] O ok              0.2s  [단서 09:17:58] seat=8 pose=NONE rf=NONE ble=NONE phone=no
+[126/180] O ok              0.8s  [단서 09:26:09] seat=4 pose=NONE rf=BURST(C,-62dBm) ble=NEW(-76dBm) phone=no
+[127/180] O ok              0.8s  [단서 16:19:09] seat=9 pose=NONE rf=BURST(C,-44dBm) ble=NONE phone=no
+[128/180] O ok              0.6s  [단서 16:04:55] seat=12 pose=DOWN(1.6s) rf=NONE ble=NONE phone=no
+[129/180] X wrong_args      0.6s  한 줄에 2자리씩 1줄로 배치돼 있어
+        정답: [{'name': 'build_seat_map', 'arguments': {'rows': 1, 'cols': 2}}]  출력: ('build_seat_map', {'rows': 2, 'cols': 1})
+[130/180] O ok              0.8s  5번 아무래도 블루투스 이어폰 쓰는 듯, 표시 부탁
+[131/180] X wrong_args      0.5s  66번은 정상이었어
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 66}}]  출력: ('clear_alert', {'seat': 6})
+[132/180] O ok              0.8s  [단서 10:56:18] seat=7 pose=NONE rf=BURST(L,-47dBm) ble=NONE phone=no
+[133/180] O ok              0.8s  [단서 17:20:33] seat=10 pose=NONE rf=NONE ble=NONE phone=yes
+[134/180] O ok              0.8s  [단서 17:50:44] seat=1 pose=HEAD(3.2s) rf=NONE ble=NONE phone=no
+[135/180] O ok              0.2s  [단서 16:12:07] seat=9 pose=NONE rf=NONE ble=NONE phone=no
+[136/180] O ok              0.7s  [단서 17:52:56] seat=2 pose=SIDE(1.5s) rf=NONE ble=NONE phone=yes
+[137/180] O ok              0.8s  [단서 16:57:34] seat=10 pose=HEAD(3.4s) rf=BURST(R,-75dBm) ble=NEW(-50dBm) phone=yes
+[138/180] O ok              0.2s  [단서 14:47:45] seat=4 pose=NONE rf=NONE ble=NONE phone=no
+[139/180] O ok              0.8s  [단서 12:03:51] seat=10 pose=DOWN(5.4s) rf=BURST(L,-71dBm) ble=NEW(-64dBm) phone=no
+[140/180] O ok              0.8s  [단서 17:48:34] seat=4 pose=NONE rf=BURST(R,-40dBm) ble=NEW(-73dBm) phone=no
+[141/180] O ok              0.6s  [단서 17:39:47] seat=9 pose=DOWN(1.0s) rf=NONE ble=NONE phone=no
+[142/180] O ok              0.8s  [단서 11:21:41] seat=3 pose=HEAD(5.1s) rf=NONE ble=NONE phone=no
+[143/180] O ok              0.8s  [단서 16:01:46] seat=10 pose=HEAD(7.5s) rf=NONE ble=NONE phone=no
+[144/180] X wrong_args      0.6s  95번은 정상이었어
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 95}}]  출력: ('clear_alert', {'seat': 9})
+[145/180] O ok              0.8s  [단서 11:22:50] seat=11 pose=NONE rf=NONE ble=NEW(-70dBm) phone=no
+[146/180] O ok              0.8s  [단서 15:34:05] seat=4 pose=HEAD(2.8s) rf=BURST(R,-61dBm) ble=NONE phone=no
+[147/180] O ok              0.7s  [단서 16:28:10] seat=3 pose=DOWN(1.9s) rf=BURST(C,-42dBm) ble=NONE phone=no
+[148/180] O ok              0.7s  3번 학번 알려줘
+[149/180] O ok              0.7s  [단서 10:38:17] seat=4 pose=SIDE(2.0s) rf=NONE ble=NONE phone=no
+[150/180] O ok              0.7s  [단서 16:25:00] seat=6 pose=SIDE(3.8s) rf=NONE ble=NONE phone=no
+[151/180] O ok              0.4s  표시된 거 싹 다 없애줘
+[152/180] O ok              0.8s  [단서 10:27:20] seat=3 pose=NONE rf=BURST(L,-73dBm) ble=NONE phone=no
+[153/180] O ok              0.8s  [단서 17:40:51] seat=12 pose=SIDE(3.1s) rf=NONE ble=NONE phone=no
+[154/180] X wrong_args      0.6s  47번 학생 봤는데 별일 아니야
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 47}}]  출력: ('clear_alert', {'seat': 40})
+[155/180] O ok              0.8s  [단서 16:23:56] seat=1 pose=NONE rf=BURST(L,-65dBm) ble=NONE phone=no
+[156/180] O ok              0.6s  응시생 14명이고 이제 시작할게
+[157/180] O ok              0.7s  [단서 16:42:31] seat=7 pose=NONE rf=NONE ble=NONE phone=yes
+[158/180] O ok              0.8s  [단서 17:42:52] seat=7 pose=SIDE(1.7s) rf=NONE ble=NEW(-50dBm) phone=no
+[159/180] O ok              0.8s  [단서 10:36:31] seat=3 pose=DOWN(5.8s) rf=NONE ble=NONE phone=no
+[160/180] O ok              0.6s  [단서 09:56:03] seat=3 pose=DOWN(1.3s) rf=NONE ble=NONE phone=no
+[161/180] O ok              0.8s  [단서 09:08:51] seat=12 pose=SIDE(3.4s) rf=NONE ble=NONE phone=no
+[162/180] O ok              0.5s  3번 좌석 표시 지워줘
+[163/180] O ok              0.3s  [단서 14:29:57] seat=8 pose=NONE rf=NONE ble=NONE phone=no
+[164/180] O ok              0.8s  [단서 16:43:52] seat=2 pose=SIDE(4.3s) rf=NONE ble=NONE phone=no
+[165/180] O ok              0.8s  [단서 09:36:39] seat=12 pose=HEAD(5.4s) rf=NONE ble=NONE phone=no
+[166/180] O ok              0.8s  [단서 12:12:59] seat=7 pose=HEAD(3.5s) rf=NONE ble=NONE phone=no
+[167/180] O ok              0.7s  [단서 15:43:03] seat=4 pose=NONE rf=BURST(L,-48dBm) ble=NEW(-59dBm) phone=yes
+[168/180] O ok              0.8s  [단서 17:19:41] seat=11 pose=SIDE(4.9s) rf=NONE ble=NONE phone=no
+[169/180] O ok              0.3s  [단서 17:07:22] seat=8 pose=NONE rf=NONE ble=NONE phone=no
+[170/180] O ok              0.8s  [단서 12:28:44] seat=4 pose=DOWN(2.8s) rf=BURST(L,-40dBm) ble=NONE phone=no
+[171/180] O ok              0.8s  [단서 15:55:40] seat=4 pose=NONE rf=BURST(R,-55dBm) ble=NEW(-73dBm) phone=no
+[172/180] O ok              0.7s  [단서 15:07:22] seat=1 pose=DOWN(6.5s) rf=NONE ble=NONE phone=no
+[173/180] O ok              0.5s  7번 풀어줘
+[174/180] O ok              0.3s  [단서 16:34:17] seat=8 pose=NONE rf=NONE ble=NONE phone=no
+[175/180] O ok              0.5s  6번 좌석 표시 지워줘
+[176/180] O ok              0.8s  [단서 12:37:14] seat=12 pose=DOWN(1.9s) rf=BURST(C,-54dBm) ble=NONE phone=no
+[177/180] O ok              0.3s  [단서 12:54:29] seat=4 pose=NONE rf=NONE ble=NONE phone=no
+[178/180] O ok              0.7s  넌 뭐 하는 애야?
+[179/180] O ok              0.8s  [단서 14:40:58] seat=11 pose=SIDE(1.6s) rf=NONE ble=NEW(-75dBm) phone=no
+[180/180] X wrong_args      0.6s  60번은 정상이었어
+        정답: [{'name': 'clear_alert', 'arguments': {'seat': 60}}]  출력: ('clear_alert', {'seat': 6})
+
+===== 결과: jetson-exam-guard =====
+정확도 164/180 = 91.1%   에러율 8.9%
+  no_call      : 0
+  wrong_tool   : 5
+  wrong_args   : 10
+  unwanted_call: 1
+평균 응답 시간 0.62s

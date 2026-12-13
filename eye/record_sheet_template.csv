@@ -1,0 +1,4 @@
+round,video,start,seat1,seat2,seat3,who1,who2,who3
+1,round_01,00:05,G1,N,n4,A,B,C
+2,round_01,00:20,N,P1,n1,A,B,C
+3,round_01,00:35,E2,n3,S1,A,B,C

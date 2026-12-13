@@ -1,0 +1,58 @@
+|--- nose_min <= 0.77
+|   |--- side_vs_center <= 0.33
+|   |   |--- d_yaw_max <= -0.40
+|   |   |   |--- tilt_max <= 0.11
+|   |   |   |   |--- class: normal
+|   |   |   |--- tilt_max >  0.11
+|   |   |   |   |--- class: head
+|   |   |--- d_yaw_max >  -0.40
+|   |   |   |--- d_dn_max <= -0.35
+|   |   |   |   |--- class: head
+|   |   |   |--- d_dn_max >  -0.35
+|   |   |   |   |--- eye_min <= 0.25
+|   |   |   |   |   |--- class: head
+|   |   |   |   |--- eye_min >  0.25
+|   |   |   |   |   |--- class: normal
+|   |--- side_vs_center >  0.33
+|   |   |--- yaw_mean <= 0.42
+|   |   |   |--- ear_min <= 0.33
+|   |   |   |   |--- class: head
+|   |   |   |--- ear_min >  0.33
+|   |   |   |   |--- class: head
+|   |   |--- yaw_mean >  0.42
+|   |   |   |--- class: normal
+|--- nose_min >  0.77
+|   |--- ys_std <= 0.10
+|   |   |--- ye_absmean <= 0.05
+|   |   |   |--- d_nose_min <= 0.42
+|   |   |   |   |--- d_ys_mean <= -0.01
+|   |   |   |   |   |--- class: down
+|   |   |   |   |--- d_ys_mean >  -0.01
+|   |   |   |   |   |--- class: normal
+|   |   |   |--- d_nose_min >  0.42
+|   |   |   |   |--- down_mean <= 0.74
+|   |   |   |   |   |--- class: down
+|   |   |   |   |--- down_mean >  0.74
+|   |   |   |   |   |--- class: down
+|   |   |--- ye_absmean >  0.05
+|   |   |   |--- d_ys_absmax <= 0.10
+|   |   |   |   |--- yaw_mean <= 0.05
+|   |   |   |   |   |--- class: normal
+|   |   |   |   |--- yaw_mean >  0.05
+|   |   |   |   |   |--- class: down
+|   |   |   |--- d_ys_absmax >  0.10
+|   |   |   |   |--- class: normal
+|   |--- ys_std >  0.10
+|   |   |--- down_max <= 1.02
+|   |   |   |--- d_ye_absmean <= -0.01
+|   |   |   |   |--- class: normal
+|   |   |   |--- d_ye_absmean >  -0.01
+|   |   |   |   |--- down_mean <= 0.84
+|   |   |   |   |   |--- class: side
+|   |   |   |   |--- down_mean >  0.84
+|   |   |   |   |   |--- class: side
+|   |   |--- down_max >  1.02
+|   |   |   |--- d_ys_std <= 0.10
+|   |   |   |   |--- class: down
+|   |   |   |--- d_ys_std >  0.10
+|   |   |   |   |--- class: normal

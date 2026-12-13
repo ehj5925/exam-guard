@@ -1,0 +1,5 @@
+{"t": 64.11, "time": "17:23:21", "kind": "ble_unknown_seat", "dev": "23668adf", "rssi": -74}
+{"t": 103.17, "time": "17:24:01", "kind": "ble_unknown_seat", "dev": "ce1b7804", "rssi": -73}
+{"t": 107.17, "time": "17:24:05", "kind": "burst", "side": "L", "rssi": -54, "packets": 58}
+{"t": 115.18, "time": "17:24:13", "kind": "burst", "side": "L", "rssi": -50, "packets": 31}
+{"t": 149.53, "time": "17:24:47", "kind": "end_exam"}
