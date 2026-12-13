@@ -109,7 +109,7 @@ exam_guard/
 
 | 항목 | 내용 |
 |---|---|
-| 노트북 | `brain/Finetune_Colab.ipynb` → [Open in Colab](https://colab.research.google.com/github/<GitHub계정>/<repo>/blob/main/brain/Finetune_Colab.ipynb) |
+| 노트북 | `brain/Finetune_Colab.ipynb` → [Open in Colab](https://colab.research.google.com/github/내아이디/exam-guard/blob/main/brain/Finetune_Colab.ipynb) |
 | 베이스 모델 | `Qwen/Qwen3-0.6B` |
 | 방법 | LoRA r=16, alpha=32, dropout 0.05 (q/k/v/o 등), lr 2e-4, epoch 2, batch 2 × accum 8 |
 | 학습 데이터 | `python3 brain/make_train_data.py` → `train.jsonl` 1,500개 (단서 판단 60% / 감독관 명령 22% / 함수 없는 말 13% / 범위 밖 값 5%) |
