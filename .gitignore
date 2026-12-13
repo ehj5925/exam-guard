@@ -10,3 +10,4 @@ eye/data/videos/
 __pycache__/
 *.pyc
 check_camera.jpg
+datasets/

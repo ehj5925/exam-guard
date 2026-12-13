@@ -216,8 +216,8 @@ python3 bench/loop_latency.py              # 센서 → 알림 전체 루프 시
 | 귀 (시연 장소) | 기준값 28.3 패킷/초, 무선 송신 탐지 **97%** (36/37), 평소 잘못 울림 10분당 1.3번 |
 | 오프라인 | 인터넷 차단 상태에서 전체 루프 동작, LLM 0.58~0.99초 |
 | tegrastats | 대기 RAM 4.4GB · GPU 0% · 5.5W → 실행 중 RAM 4.5GB · GPU 최대 91% · 최대 11.7W |
-| 자세 모델 FP32 / FP16 / INT8 | `bench/eye_results.md` |
-| 전체 루프 응답 시간 | `bench/loop_results.md` |
+| 자세 모델 추론 (TensorRT, MAXN_SUPER) | PyTorch FP32 22.0ms → TRT FP32 8.2ms → **FP16 4.3ms** → INT8 3.5ms (`bench/eye_results.md`) |
+| 전체 루프 응답 시간 | Wi-Fi 폭발 감지 → 상자 알림 평균 4.2초, LLM 판단 평균 1.0초, LLM 출력 55.8 토큰/초 (`bench/loop_results.md`, `bench/llm_results.md`) |
 
 ---
 
