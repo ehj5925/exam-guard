@@ -3,7 +3,7 @@
 시험장 부정행위 **의심 단서**를 Jetson 안에서 판단해 **감독관 책상에만 조용히** 알려 주는 온디바이스 AI 에이전트.
 카메라 자세 인식(YOLO11n-pose + RF)과 Wi-Fi·블루투스 전파 감지(ESP32 ×2)를 결합하고, 파인튜닝한 LLM(Qwen3 0.6B)이 함수 호출로 알림 상자(Arduino Uno: 좌석 LED 8개 · RGB LED · LCD · 확인 버튼)를 구동합니다.
 
-> 시연 영상: (백업 영상 링크를 여기에)
+> 시연 영상 (1분, 인터넷 차단 상태): [Google Drive](https://drive.google.com/file/d/1jxOI5Tzn3ROV7ZGKxJmhXktY1MRIpeF8/view?usp=sharing)
 > 지능형 IoT 통신시스템 2026 기말 프로젝트 · 이학준 · 김민엽 · 김형겸
 
 **지키는 원칙**: 소리 없음 · 학생을 공개적으로 지목하지 않음 · 시스템은 "의심/확인 필요"까지만, 판단과 조치는 감독관 · 전파 방해 없음(양만 세고 내용은 보지 않음, 기기 주소는 해시) · 촬영은 동의한 팀원만, 학습 후 영상 삭제
@@ -121,7 +121,7 @@ Jetson으로 보내기:
 ```bash
 scp exam-guard-Q8_0.gguf <user>@<jetson-ip>:~/models/
 ```
-(GGUF 610MB는 GitHub 용량 제한 때문에 repo에 넣지 않았어요. 다운로드 링크: `<여기에 Google Drive 링크>`)
+(GGUF 610MB는 GitHub 용량 제한 때문에 repo에 넣지 않았어요. 다운로드 링크: [exam-guard-Q8_0.gguf (Google Drive)](https://drive.google.com/file/d/12GTJcr9ywahnSuPbU88_v0tCvq4Jg7F1/view?usp=drive_link))
 
 ---
 
