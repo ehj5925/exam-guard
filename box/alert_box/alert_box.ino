@@ -8,8 +8,9 @@
     - LCD 1602     : 윗줄 "SEAT 3 GLASSES?" / 아랫줄 "URGENT  [1/2]" (알림이 여러 개면 2.5초마다 차례로)
     - 확인 버튼    : 지금 LCD에 보이는 좌석을 "확인함"으로 끄고 Jetson에 ACK,<좌석> 을 보낸다.
 
-  배선 (자세한 그림은 box/배선표.md)
-    좌석 LED 1~8 : D2 D3 D4 D5 D6 D7 D8 D12  → 220Ω 저항 → LED 긴 다리(+), 짧은 다리(-) → GND
+  배선 (자세한 그림은 box/wiring.html, 배선도 v2)
+    좌석 LED 1~8 : D3 D5 D7 D12 D2 D4 D6 D8 → LED 긴 다리(+), 짧은 다리(-) → 220Ω 저항 → GND
+                   (뚜껑 감독관 쪽 줄 1~4번 = D3 D5 D7 D12, 그다음 줄 5~8번 = D2 D4 D6 D8)
     RGB 모듈     : R=D9  G=D10  B=D11  -(공통)=GND   ("+" 공통인 모듈이면 아래 RGB_COMMON_ANODE를 true로)
     확인 버튼    : A0 ↔ 버튼 ↔ GND (대각선 다리 두 개 사용, 저항 필요 없음)
     LCD I2C      : GND-GND, VCC-5V, SDA-A4, SCL-A5   (주소 0x27/0x3F 자동으로 찾음)
@@ -26,7 +27,7 @@
 #include <LiquidCrystal_I2C.h>
 
 // ---------------- 바꿀 수 있는 설정 ----------------
-const uint8_t SEAT_PINS[8] = {2, 3, 4, 5, 6, 7, 8, 12};
+const uint8_t SEAT_PINS[8] = {3, 5, 7, 12, 2, 4, 6, 8};   // 뚜껑 자리 1~8번 (배선도 v2)
 const uint8_t PIN_R = 9, PIN_G = 10, PIN_B = 11;
 const uint8_t PIN_BTN = A0;
 const bool RGB_COMMON_ANODE = false;   // RGB 모듈 공통 핀에 "+"라고 써 있으면 true

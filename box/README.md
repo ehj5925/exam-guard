@@ -39,14 +39,14 @@
 ```
              Arduino Uno
            ┌─────────────┐
- 좌석1 LED ─┤ D2          │
- 좌석2 LED ─┤ D3          │
- 좌석3 LED ─┤ D4          │
- 좌석4 LED ─┤ D5          │
- 좌석5 LED ─┤ D6          │
- 좌석6 LED ─┤ D7          │
- 좌석7 LED ─┤ D8          │
- 좌석8 LED ─┤ D12         │
+ 좌석1 LED ─┤ D3          │
+ 좌석2 LED ─┤ D5          │
+ 좌석3 LED ─┤ D7          │
+ 좌석4 LED ─┤ D12         │
+ 좌석5 LED ─┤ D2          │
+ 좌석6 LED ─┤ D4          │
+ 좌석7 LED ─┤ D6          │
+ 좌석8 LED ─┤ D8          │
    RGB  R ─┤ D9          │
    RGB  G ─┤ D10         │
    RGB  B ─┤ D11         │
@@ -59,7 +59,7 @@
 ```
 
 **좌석 LED 하나 (8번 똑같이)**
-`D2 → 220Ω 저항 → LED 긴 다리(+)` , `LED 짧은 다리(-) → GND 줄`
+`D3 → LED 긴 다리(+)` , `LED 짧은 다리(-) → 220Ω 저항 → GND 칸` (배선도 v2: 저항은 뚜껑의 미니 브레드보드에)
 
 **RGB 모듈**: `R→D9, G→D10, B→D11, -(또는 GND)→GND`
 - 모듈 공통 핀에 **`+`** 라고 써 있으면: `alert_box.ino` 위쪽 `RGB_COMMON_ANODE`를 `true`로 바꾸고 그 핀은 5V에 꽂기.

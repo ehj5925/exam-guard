@@ -49,8 +49,8 @@
 
 | 부품 | 핀 |
 |---|---|
-| 좌석 LED 1~7 | D2~D8 (각 220Ω 저항 → LED +, LED − → GND) |
-| 좌석 LED 8 | D12 |
+| 좌석 LED 1~4 | D3 / D5 / D7 / D12 (LED + 쪽) |
+| 좌석 LED 5~8 | D2 / D4 / D6 / D8 (LED + 쪽), LED − → 220Ω → GND |
 | RGB LED R / G / B | D9 / D10 / D11, − → GND |
 | 확인 버튼 | A0 ↔ GND (내부 풀업) |
 | LCD 1602 I2C | SDA→A4, SCL→A5, VCC→5V, GND→GND (주소 0x27/0x3F 자동) |
